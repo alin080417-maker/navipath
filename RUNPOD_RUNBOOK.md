@@ -2,7 +2,7 @@
 
 > 這是**操作手冊**（怎麼登入、開機 setup、tmux 跑、斷線重連、同步結果、踩坑）。
 > **實驗要跑什麼指令**看當前 SOP：`specs/01_sop_navipath-cl_phase0.md`（N1/N2…）。
-> 萃取自 `legacy/ONBOARDING_runbook.md` + `legacy/RUN_TASK2_tmux.md` 並更新到目前架構。
+> 已更新到目前 NaviPath-CL 架構。
 
 ```bash
 # 全程用這個變數（依你的 pod 調整）
