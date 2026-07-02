@@ -155,14 +155,14 @@ M3 三項交付狀態：
 
 老師定調：在現有 WSI navigation agent 之上擴增 CL；7/3 報 agent+CL 架構（含圖）+ 到 7/2 的實驗結果。
 
-- **新 SOP**：`specs/01_sop_navipath-cl_phase0.md`（N0–N8，取代 `legacy/SOP_v0.4.md`）。看板新增 `site/sop.html`（SOP Tab）。
+- **新 SOP**：`specs/01_sop_navipath-cl_phase0.md`（N0–N8）。看板新增 `site/sop.html`（SOP Tab）。
 - **架構圖（vector SVG，可轉 PDF）**：
   - 總圖 `site/figs/arch_navipath_cl.svg`（頂刊寬幅，frozen/CNL/CL-memory/future 四色）。
   - 細部 `site/figs/arch_navipath_cl_detail.svg`（CNL → Backbone Interface → QPMIL instance，源自 STORYLINE §6）。
   - 兩張皆掛上 `site/architecture.html`；`index.html#arch` 舊 `Fig1_arch.png`（被打槍那張）已換成新總圖。
   - 修正：SVG 內 `…`/`—` 等標點造成 XML 破損 → 全改 ASCII，xml parse 驗證 OK。
 - **wiki 04**：`docs/wiki/04_generalization-and-attribution.md`（兩條軸：backbone CL 家族 vs 我們的 CNL/NSM；歸因＝凍結同一 backbone 只動 navigation 層）。
-- **README 重寫**；14 個舊/v0.4 MD 歸檔 `legacy/`（保留 STORYLINE/COLLAB_PLAYBOOK/SESSION_CONTEXT/RUNPOD_*）。
+- **README 重寫**；舊 v0.4 文件已於後續清理移除。
 - **下一步 N1**：實作 `navipath_moe/sequential_observation.py`（Observation State + 多步 budgeted observation）。
 
 ---

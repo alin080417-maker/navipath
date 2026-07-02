@@ -1,6 +1,5 @@
 # SOP · NaviPath-CL Phase-0（6/27 → 7/20）
 
-> 取代 `legacy/SOP_v0.4.md`（舊 selector 進度，已不報告）。
 > 老師 bottom line：**在現有 WSI navigation agent 之上，擴增 CL 能力**。7/3 報「agent + CL 的預計架構（含架構圖）」+「到 7/2 跑出的實驗結果」。
 > Authoritative 架構：`specs/decisions/ADR-0006-*.md`；定義/歸因：`docs/wiki/`；敘事：`STORYLINE.md`；看板：`site/`。
 
@@ -16,7 +15,7 @@
 
 ### N0 — 架構鎖定（6/27）✅
 - 通用架構圖（`site/figs/arch_navipath_cl.svg`）+ 細部圖（§STORYLINE 6）。
-- wiki 04（通用化 + 歸因）；舊 v0.4 檔歸檔 `legacy/`；README 重寫。
+- wiki 04（通用化 + 歸因）；README 重寫。
 - **交付**：`site/architecture.html`、`docs/wiki/04`、本 SOP。
 
 ### N1 — 實作 Sequential Budgeted Observation（6/28–6/29）★ 新肉

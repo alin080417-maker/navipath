@@ -63,7 +63,4 @@ navipath_moe/           核心程式（agent / backbone adapter / NSM …）
 outputs/                實驗結果（進 git）
 reports/                雙月 / 年度報告
 paper/                  論文
-legacy/                 舊 v0.4 文件（待整理，勿污染新脈絡）
 ```
-
-> 舊版 v0.4 文件已歸檔於 `legacy/`（含舊 README）。
